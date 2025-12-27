@@ -5,7 +5,7 @@ export default function Projects() {
     {
       title: "Digital Impacts Webpage",
       description:
-        "A simple project description goes here. Briefly explain what it does and why it’s cool.",
+        "Digital Impacts is a non-profit organization focused on leveraging technology for social good. This project involved creating a responsive and user-friendly website to showcase their initiatives and impact.",
       image: "/digital-impacts-project.png",
       link: "https://github.com/AcidBunny111/Digital-Impacts",
     },
@@ -14,7 +14,7 @@ export default function Projects() {
       description:
         "A college admission form project built using react, featuring form validation and responsive design.",
       image: "/college-form.png",
-      link: "https://acidbunny111.github.io/Admission-Form/",
+      link: "https://github.com/AcidBunny111/Admission-Form",
     },
     {
       title: "Calculator",
